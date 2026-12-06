@@ -1,0 +1,49 @@
+/* sass/components/_favoritos.css */
+
+@use '../abstracts/variables';
+
+.app-favoritos {
+  border: 1px solid gray;
+  padding: 20px;
+  margin-top: 12px;
+  border-radius: 10px;
+  background: variables.$background-detail-color;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  h3 {
+    margin: 10px 0;
+  }
+  .favoritos-lista {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    .favoritos-item {
+      min-width: 147px;
+      border: 1px solid gray;
+      border-radius: 8px;
+      padding: 15px;
+      text-align: center;
+      cursor: pointer;
+      background: variables.$background-card-color;
+      transition: all 0.2s ease;
+      &:hover {
+        transform: scale(1.05);
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        border: 1px solid rgb(0, 149, 255);
+        background: rgb(226, 238, 255);
+      }
+      p {
+        text-transform: capitalize;
+        font-weight: bold;
+        margin: 0 0 6px 0;
+      }
+      img {
+        display: block;
+        margin: 0 auto;
+        width: 140px;
+        height: 140px;
+        object-fit: contain;
+      }
+    }
+  }
+}

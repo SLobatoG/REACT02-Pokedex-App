@@ -1,0 +1,29 @@
+/* sass/components/_tipos.css */
+
+.tipo {
+  color: white;
+  font-weight: bold;
+  text-transform: capitalize;
+  font-size: 14px;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.tipo.normal { background-color: #A8A77A; }
+.tipo.fire { background-color: #EE8130; }
+.tipo.water { background-color: #6390F0; }
+.tipo.electric { background-color: #F7D02C; }
+.tipo.grass { background-color: #7AC74C; }
+.tipo.ice { background-color: #96D9D6; }
+.tipo.fighting { background-color: #C22E28; }
+.tipo.poison { background-color: #A33EA1; }
+.tipo.ground { background-color: #E2BF65; }
+.tipo.flying { background-color: #A98FF3; }
+.tipo.psychic { background-color: #F95587; }
+.tipo.bug { background-color: #A6B91A; }
+.tipo.rock { background-color: #B6A136; }
+.tipo.ghost { background-color: #735797; }
+.tipo.dragon { background-color: #6F35FC; }
+.tipo.dark { background-color: #705746; }
+.tipo.steel { background-color: #B7B7CE; }
+.tipo.fairy { background-color: #D685AD; }

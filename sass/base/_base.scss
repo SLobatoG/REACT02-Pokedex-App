@@ -1,0 +1,38 @@
+/* sass/base/_base.css */
+
+@use '../abstracts/variables';
+
+body, label, button, input, select {
+    font-family: variables.$primary-font;
+    color: #333;
+}
+
+body {
+    max-width: 603px;
+    margin: 40px auto;
+    padding: 0;
+}
+
+.app-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 0 10px 0;
+    padding: 0;
+    h1 {
+        margin: 0;
+        padding: 0;
+    }
+    div {
+        display: flex;
+        gap: 4px;
+        button:nth-of-type(-n+2) { //seleccionar el primero y segundo
+            width: 69px;
+        }
+        button:last-of-type { //seleccionar el último
+            width: 142px;
+            margin-left: 6px;
+        }
+    }
+}

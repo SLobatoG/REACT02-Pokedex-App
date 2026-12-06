@@ -1,0 +1,16 @@
+/* sass/components/_herramientas.css */
+
+.app-herramientas {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+  label {
+    width: 250px;
+  }
+  button {
+    width: 90px;
+  }
+  input {
+    width: 135px;
+  }
+}
